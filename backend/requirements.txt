@@ -1,0 +1,5 @@
+fastapi==0.124.2
+openai==2.14.0
+pytest==9.0.2
+uvicorn[standard]==0.38.0
+yt-dlp==2025.12.8

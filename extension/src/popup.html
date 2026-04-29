@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Video Extraction</title>
+    <style>
+      body {
+        width: 280px;
+        margin: 0;
+        padding: 14px;
+        color: #111827;
+        font: 13px/1.4 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 15px;
+        font-weight: 650;
+      }
+
+      p {
+        margin: 0 0 10px;
+        color: #4b5563;
+      }
+
+      .status {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        padding-top: 8px;
+        border-top: 1px solid #e5e7eb;
+        color: #111827;
+      }
+
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: #9ca3af;
+      }
+
+      .dot.active {
+        background: #059669;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Video Extraction</h1>
+    <p>Collects sanitized visible evidence from YouTube watch pages for the local backend.</p>
+    <div class="status">
+      <span class="dot" id="dot"></span>
+      <span id="status">Checking this tab...</span>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
